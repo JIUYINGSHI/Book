@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "language": "zh",
+  "lastAppliedChapter": 1985,
+  "projectionVersion": 1,
+  "migrationWarnings": [
+    "HOOK_001:status normalized from \"未触发\" to \"open\"",
+    "HOOK_002:status normalized from \"未触发\" to \"open\"",
+    "HOOK_003:status normalized from \"未触发\" to \"open\"",
+    "HOOK_004:status normalized from \"未触发\" to \"open\"",
+    "HOOK_005:status normalized from \"未触发\" to \"open\"",
+    "HOOK_001:status normalized from \"已触发\" to \"open\"",
+    "HOOK_002:status normalized from \"已触发\" to \"open\"",
+    "HOOK_002:lastAdvancedChapter normalized from \"生物能量脉冲传输大量数学/物理信息至林砚舟意识\" to 0",
+    "HOOK_004:status normalized from \"已验证\" to \"open\"",
+    "HOOK_004:lastAdvancedChapter normalized from \"频谱峰值与母亲公式完全匹配，临界值=规则交互强度的函数\" to 0",
+    "HOOK_005:status normalized from \"已激活\" to \"open\"",
+    "HOOK_005:lastAdvancedChapter normalized from \"林砚舟成为\"桥梁/媒介\"而非观察者，手掌光纹永久融合\" to 0",
+    "HOOK_002:lastAdvancedChapter normalized from \"影行者身份进一步模糊——几何体在月光下呈现棱镜质感，可能具有更复杂的本质\" to 0",
+    "HOOK_005:lastAdvancedChapter normalized from \"手掌光纹被确认为\"能量交换接口\"而非永久融合；观测站记录林砚舟的存在并准备发送信号\" to 0",
+    "NEW_HOOK_006:status normalized from \"新埋设\" to \"open\"",
+    "NEW_HOOK_006:lastAdvancedChapter normalized from \"激光测距仪作为\"频率解析工具\"被赋予新功能，暗示主角将用科学方法破解魔法系统\" to 0",
+    "NEW_HOOK_007:status normalized from \"新埋设\" to \"open\""
+  ]
+}

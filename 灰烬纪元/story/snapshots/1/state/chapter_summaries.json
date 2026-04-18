@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "chapter": 2,
+      "title": "第一笔交易",
+      "characters": "沈烬、灰商",
+      "events": "与神秘灰商谈判，获庇护所和定金；发现洞穴防御系统与被束缚存在",
+      "stateChanges": "进入安全区，获得生存物资，与追杀者形成暂时对峙",
+      "hookActivity": "H-001~H-005全部推进",
+      "mood": "紧张中夹杂算计",
+      "chapterType": "交易章"
+    },
+    {
+      "chapter": 1,
+      "title": "拍卖场",
+      "characters": "沈烬、灰商、中年男人",
+      "events": "完成庇护所交易，获得信息卡与契约书；拍卖会旁观",
+      "stateChanges": "获得庇护所使用权；存在值4500点",
+      "hookActivity": "H-001/H-002/H-003开启",
+      "mood": "紧张→计算→暂时放松",
+      "chapterType": "生存/交易"
+    }
+  ]
+}

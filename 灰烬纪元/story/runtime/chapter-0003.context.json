@@ -1,0 +1,75 @@
+{
+  "chapter": 3,
+  "selectedContext": [
+    {
+      "source": "story/current_focus.md",
+      "reason": "Current task focus for this chapter.",
+      "excerpt": "(Describe what the next 1-3 chapters should prioritize.)"
+    },
+    {
+      "source": "story/current_state.md",
+      "reason": "Preserve hard state facts referenced by mustKeep.",
+      "excerpt": "| 字段 | 值 |"
+    },
+    {
+      "source": "story/story_bible.md",
+      "reason": "Preserve canon constraints referenced by mustKeep.",
+      "excerpt": "每境修士每小时自然流失10×(境界系数)点\"存在值\""
+    },
+    {
+      "source": "story/volume_outline.md",
+      "reason": "Anchor the default planning node for this chapter.",
+      "excerpt": "《活下去的代价》：**"
+    },
+    {
+      "source": "story/current_state.md#主角状态",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "主角状态 | 凝灰境，存在值流失加速中，与灰商达成临时交易协议"
+    },
+    {
+      "source": "story/current_state.md#当前冲突",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前冲突 | 生存压力 × 交易信任危机 × 被束缚存在的秘密"
+    },
+    {
+      "source": "story/current_state.md#当前目标",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前目标 | 评估交易风险，决定是否接受庇护所；寻找被束缚存在的线索"
+    },
+    {
+      "source": "story/current_state.md#当前限制",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前限制 | 追杀者已接近洞穴，必须在拍卖场前完成交易；无法离开庇护所"
+    },
+    {
+      "source": "story/chapter_summaries.md#1",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "逃命 | 沈烬被追杀至荒原边缘；发现【烬核】异象 | 修为未变，身份暴露，核心物品增加凡灰 | H01埋设/H02待定"
+    },
+    {
+      "source": "story/chapter_summaries.md#2",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "第一笔交易 | 与神秘灰商谈判，获庇护所和定金；发现洞穴防御系统与被束缚存在 | 进入安全区，获得生存物资，与追杀者形成暂时对峙 | H-001~H-005全部推进"
+    },
+    {
+      "source": "story/pending_hooks.md#H-001",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "人物身份 | open | 第3章内揭示部分信息 | 可能关联焚世教高层或灰烬猎户会"
+    },
+    {
+      "source": "story/pending_hooks.md#H-002",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "被束缚存在 | open | 第3章沈烬要求释放时灰商拒绝 | 可能与烬核来源有关"
+    },
+    {
+      "source": "story/pending_hooks.md#H-003",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "追杀者身份 | open | 拍卖场对决前必须查明 | 与焚世教或灰烬猎户会相关"
+    },
+    {
+      "source": "story/pending_hooks.md#H-004",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "庇护所机制 | open | 第3章需测试其实际效果 | 可能涉及古老技术"
+    }
+  ]
+}

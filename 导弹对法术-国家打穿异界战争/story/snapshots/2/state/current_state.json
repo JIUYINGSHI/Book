@@ -1,0 +1,53 @@
+{
+  "chapter": 2,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "阿尔卑斯山脉界门裂隙区 - 废弃观测站地下室，能量转换器主节点前",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "手掌光纹持续发烫发热，意识到融合是能量交换接口；正在操作激光测距仪准备解析核心频率",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "在两分钟内找到正确波长破坏/关闭能量转换器主节点，阻止固化率突破临界值",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "影行者信号干扰仅剩2-3分钟；观测站网络已记录他们的存在并可能发送追踪信号",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "观测站系统（未知操作者）vs 林砚舟+影行者；悬浮光球作为潜在威胁/关键组件",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "时间紧迫下的技术对抗：用科技手段解析魔法核心频率，阻止异界魔法被永久锁定",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    }
+  ]
+}

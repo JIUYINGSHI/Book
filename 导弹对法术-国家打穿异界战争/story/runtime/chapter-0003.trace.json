@@ -1,0 +1,28 @@
+{
+  "chapter": 3,
+  "plannerInputs": [
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\runtime\\chapter-0003.intent.md"
+  ],
+  "composerInputs": [
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\runtime\\chapter-0003.intent.md"
+  ],
+  "selectedSources": [
+    "story/current_focus.md",
+    "story/current_state.md",
+    "story/story_bible.md",
+    "story/volume_outline.md",
+    "story/current_state.md#当前冲突",
+    "story/current_state.md#当前目标",
+    "story/current_state.md#主角状态",
+    "story/current_state.md#当前限制",
+    "story/chapter_summaries.md#1",
+    "story/chapter_summaries.md#2",
+    "story/pending_hooks.md#HOOK_003",
+    "story/pending_hooks.md#NEW_HOOK_007",
+    "story/pending_hooks.md#HOOK_004",
+    "story/pending_hooks.md#NEW_HOOK_006"
+  ],
+  "notes": [
+    "allow local outline deferral"
+  ]
+}

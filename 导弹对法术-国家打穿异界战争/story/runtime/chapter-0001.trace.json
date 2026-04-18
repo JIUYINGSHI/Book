@@ -1,0 +1,34 @@
+{
+  "chapter": 1,
+  "plannerInputs": [
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\author_intent.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\current_focus.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\story_bible.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\volume_outline.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\book_rules.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\current_state.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\pending_hooks.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\chapter_summaries.md",
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\memory.db"
+  ],
+  "composerInputs": [
+    "E:\\Documents\\BOOK\\books\\导弹对法术-国家打穿异界战争\\story\\runtime\\chapter-0001.intent.md"
+  ],
+  "selectedSources": [
+    "story/current_focus.md",
+    "story/current_state.md",
+    "story/story_bible.md",
+    "story/volume_outline.md",
+    "story/current_state.md#当前目标",
+    "story/current_state.md#当前冲突",
+    "story/current_state.md#主角状态",
+    "story/current_state.md#当前限制",
+    "story/pending_hooks.md#HOOK_001",
+    "story/pending_hooks.md#HOOK_002",
+    "story/pending_hooks.md#HOOK_003",
+    "story/pending_hooks.md#HOOK_004"
+  ],
+  "notes": [
+    "allow local outline deferral"
+  ]
+}

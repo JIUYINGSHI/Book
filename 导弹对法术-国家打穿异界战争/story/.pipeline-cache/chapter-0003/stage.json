@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "bookId": "导弹对法术-国家打穿异界战争",
+  "chapterNumber": 3,
+  "inputFingerprint": "2e1c755d5c14af68",
+  "status": "running",
+  "finalizeStatus": "pending",
+  "stages": {
+    "write": {
+      "status": "pending"
+    },
+    "postwrite-fix": {
+      "status": "pending"
+    },
+    "normalize-preaudit": {
+      "status": "pending"
+    },
+    "audit-initial": {
+      "status": "pending"
+    },
+    "revise": {
+      "status": "pending"
+    },
+    "normalize-postrevise": {
+      "status": "pending"
+    },
+    "audit-final": {
+      "status": "pending"
+    },
+    "settle": {
+      "status": "pending"
+    }
+  },
+  "skipLengthNormalization": true,
+  "startedAt": "2026-04-18T23:19:37.955Z",
+  "updatedAt": "2026-04-18T23:19:37.955Z"
+}

@@ -1,0 +1,75 @@
+{
+  "chapter": 3,
+  "selectedContext": [
+    {
+      "source": "story/current_focus.md",
+      "reason": "Current task focus for this chapter.",
+      "excerpt": "（描述接下来 1-3 章最需要优先推进的内容。）"
+    },
+    {
+      "source": "story/current_state.md",
+      "reason": "Preserve hard state facts referenced by mustKeep.",
+      "excerpt": "| 字段 | 值 |"
+    },
+    {
+      "source": "story/story_bible.md",
+      "reason": "Preserve canon constraints referenced by mustKeep.",
+      "excerpt": "界门为双向通道，但能量守恒定律在两界存在差异：地球侧物质穿越会衰减37%，异界侧魔法穿越会固化92%"
+    },
+    {
+      "source": "story/volume_outline.md",
+      "reason": "Anchor the default planning node for this chapter.",
+      "excerpt": "：确立\"建立跨维通讯协议\"的短期目标"
+    },
+    {
+      "source": "story/current_state.md#当前冲突",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前冲突 | 时间紧迫下的技术对抗：用科技手段解析魔法核心频率，阻止异界魔法被永久锁定"
+    },
+    {
+      "source": "story/current_state.md#当前目标",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前目标 | 在两分钟内找到正确波长破坏/关闭能量转换器主节点，阻止固化率突破临界值"
+    },
+    {
+      "source": "story/current_state.md#主角状态",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "主角状态 | 手掌光纹持续发烫发热，意识到融合是能量交换接口；正在操作激光测距仪准备解析核心频率"
+    },
+    {
+      "source": "story/current_state.md#当前限制",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前限制 | 影行者信号干扰仅剩2-3分钟；观测站网络已记录他们的存在并可能发送追踪信号"
+    },
+    {
+      "source": "story/chapter_summaries.md#1",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "裂隙区的回声 | 完成首次频率匹配实验，激活跨界认知桥梁，紧急撤离启动 | 手掌光纹永久融合，确认临界值动态函数规律 | HOOK_005激活，92.3%信号强度升级"
+    },
+    {
+      "source": "story/chapter_summaries.md#2",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "光谱中的规则 | 进入废弃观测站，发现冷战时期启动的能量转换器实验；触发蓝色火焰测试导致固化率异常上升；抵达地下室主节点前 | 确认92.7THz频率与悬浮光球同源；建立\"两分钟倒计时\"危机；观测站已记录主角存在 | NEW_HOOK_006/007埋设，HOOK_003推进至冷战实验层面"
+    },
+    {
+      "source": "story/pending_hooks.md#HOOK_003",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "文明 | progressing | 102 | 异界文明的存在形式"
+    },
+    {
+      "source": "story/pending_hooks.md#NEW_HOOK_007",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "阴谋 | open | 60 | 冷战时期两界接触真相"
+    },
+    {
+      "source": "story/pending_hooks.md#HOOK_004",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "能量 | open | 89 | 能量衰减规律的关键变量"
+    },
+    {
+      "source": "story/pending_hooks.md#NEW_HOOK_006",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "科技 | open | 45 | 科技与魔法的真正融合方式"
+    }
+  ]
+}

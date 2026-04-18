@@ -1,0 +1,49 @@
+{
+  "hooks": [
+    {
+      "hookId": "HOOK_001",
+      "startChapter": 0,
+      "type": "科技",
+      "status": "open",
+      "lastAdvancedChapter": 1,
+      "expectedPayoff": "38",
+      "notes": "规则公式的真正用途"
+    },
+    {
+      "hookId": "HOOK_002",
+      "startChapter": 0,
+      "type": "魔法",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "57",
+      "notes": "影行者真实身份与目的"
+    },
+    {
+      "hookId": "HOOK_003",
+      "startChapter": 0,
+      "type": "文明",
+      "status": "progressing",
+      "lastAdvancedChapter": 92,
+      "expectedPayoff": "102",
+      "notes": "异界文明的存在形式"
+    },
+    {
+      "hookId": "HOOK_004",
+      "startChapter": 0,
+      "type": "能量",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "89",
+      "notes": "能量衰减规律的关键变量"
+    },
+    {
+      "hookId": "HOOK_005",
+      "startChapter": 0,
+      "type": "规则",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "150",
+      "notes": "跨界认知桥梁的运作机制"
+    }
+  ]
+}

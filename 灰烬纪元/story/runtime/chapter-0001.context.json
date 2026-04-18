@@ -1,0 +1,65 @@
+{
+  "chapter": 1,
+  "selectedContext": [
+    {
+      "source": "story/current_focus.md",
+      "reason": "Current task focus for this chapter.",
+      "excerpt": "(Describe what the next 1-3 chapters should prioritize.)"
+    },
+    {
+      "source": "story/current_state.md",
+      "reason": "Preserve hard state facts referenced by mustKeep.",
+      "excerpt": "| 字段 | 值 |"
+    },
+    {
+      "source": "story/story_bible.md",
+      "reason": "Preserve canon constraints referenced by mustKeep.",
+      "excerpt": "每境修士每小时自然流失10×(境界系数)点\"存在值\""
+    },
+    {
+      "source": "story/volume_outline.md",
+      "reason": "Anchor the default planning node for this chapter.",
+      "excerpt": "《逃命》：**"
+    },
+    {
+      "source": "story/current_state.md#主角状态",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "主角状态 | 凝灰境（系数1.5），存在值4500点，刚获得庇护所信息卡与契约书"
+    },
+    {
+      "source": "story/current_state.md#当前冲突",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前冲突 | 生存压力 × 交易信任危机 × 被束缚存在的秘密"
+    },
+    {
+      "source": "story/current_state.md#当前目标",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前目标 | 评估交易风险；决定是否接受庇护所；寻找被束缚存在的线索"
+    },
+    {
+      "source": "story/current_state.md#当前限制",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前限制 | 追杀者已接近洞穴；必须尽快离开拍卖场；庇护所坐标固定不可移动"
+    },
+    {
+      "source": "story/pending_hooks.md#H-004",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "仲裁委员会 | open | 第2章可能触发冲突事件 | 庇护所司法体系的核心"
+    },
+    {
+      "source": "story/pending_hooks.md#H-005",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "追杀者动向 | open | 拍卖场对决前必须查明 | 与焚世教或灰烬猎户会相关"
+    },
+    {
+      "source": "story/pending_hooks.md#H-001",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "未回收 | open"
+    },
+    {
+      "source": "story/pending_hooks.md#H-002",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "未回收 | open"
+    }
+  ]
+}

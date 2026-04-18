@@ -1,0 +1,33 @@
+[
+  {
+    "number": 1,
+    "title": "裂隙区的回声",
+    "status": "ready-for-review",
+    "wordCount": 6141,
+    "createdAt": "2026-03-27T10:56:43.021Z",
+    "updatedAt": "2026-03-27T10:56:43.021Z",
+    "auditIssues": [],
+    "lengthWarnings": [
+      "第1章经过一次字数归一化后仍超出硬区间（1819-3181，实际 6141）。"
+    ],
+    "lengthTelemetry": {
+      "target": 2500,
+      "softMin": 2160,
+      "softMax": 2840,
+      "hardMin": 1819,
+      "hardMax": 3181,
+      "countingMode": "zh_chars",
+      "writerCount": 6284,
+      "postWriterNormalizeCount": 6141,
+      "postReviseCount": 0,
+      "finalCount": 6141,
+      "normalizeApplied": true,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0
+    }
+  }
+]

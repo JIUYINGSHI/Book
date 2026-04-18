@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "language": "zh",
+  "lastAppliedChapter": 92,
+  "projectionVersion": 1,
+  "migrationWarnings": [
+    "HOOK_001:status normalized from \"未触发\" to \"open\"",
+    "HOOK_002:status normalized from \"未触发\" to \"open\"",
+    "HOOK_003:status normalized from \"未触发\" to \"open\"",
+    "HOOK_004:status normalized from \"未触发\" to \"open\"",
+    "HOOK_005:status normalized from \"未触发\" to \"open\"",
+    "HOOK_001:status normalized from \"已触发\" to \"open\"",
+    "HOOK_002:status normalized from \"已触发\" to \"open\"",
+    "HOOK_002:lastAdvancedChapter normalized from \"生物能量脉冲传输大量数学/物理信息至林砚舟意识\" to 0",
+    "HOOK_004:status normalized from \"已验证\" to \"open\"",
+    "HOOK_004:lastAdvancedChapter normalized from \"频谱峰值与母亲公式完全匹配，临界值=规则交互强度的函数\" to 0",
+    "HOOK_005:status normalized from \"已激活\" to \"open\"",
+    "HOOK_005:lastAdvancedChapter normalized from \"林砚舟成为\"桥梁/媒介\"而非观察者，手掌光纹永久融合\" to 0",
+    "HOOK_002:lastAdvancedChapter normalized from \"生物信号与影行者神经活动模式高度吻合，暗示其持续活性\" to 0",
+    "HOOK_003:lastAdvancedChapter normalized from \"确认异界文明直接修改物理规则作为知识传承方式\" to 0",
+    "HOOK_005:lastAdvancedChapter normalized from \"手掌光纹持续发热，可能正在发生更深层次的融合\" to 0",
+    "HOOK_NEW:status normalized from \"新埋设\" to \"open\"",
+    "HOOK_NEW:lastAdvancedChapter normalized from \"神秘光球悬浮在撤离路线上，发出\"测试/邀请\"信号\" to 0"
+  ]
+}

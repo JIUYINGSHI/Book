@@ -1,0 +1,58 @@
+{
+  "hooks": [
+    {
+      "hookId": "H-001",
+      "startChapter": 0,
+      "type": "未回收",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "",
+      "notes": ""
+    },
+    {
+      "hookId": "H-002",
+      "startChapter": 0,
+      "type": "未回收",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "",
+      "notes": ""
+    },
+    {
+      "hookId": "H-003",
+      "startChapter": 0,
+      "type": "未回收",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "",
+      "notes": ""
+    },
+    {
+      "hookId": "H-004",
+      "startChapter": 1,
+      "type": "仲裁委员会",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "第2章可能触发冲突事件",
+      "notes": "庇护所司法体系的核心"
+    },
+    {
+      "hookId": "H-005",
+      "startChapter": 1,
+      "type": "追杀者动向",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "拍卖场对决前必须查明",
+      "notes": "与焚世教或灰烬猎户会相关"
+    },
+    {
+      "hookId": "伏笔编号",
+      "startChapter": 0,
+      "type": "回收进度",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "",
+      "notes": ""
+    }
+  ]
+}

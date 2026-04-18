@@ -1,0 +1,55 @@
+{
+  "chapter": 4,
+  "selectedContext": [
+    {
+      "source": "story/current_focus.md",
+      "reason": "Current task focus for this chapter.",
+      "excerpt": "（描述接下来 1-3 章最需要优先推进的内容。）"
+    },
+    {
+      "source": "story/current_state.md",
+      "reason": "Preserve hard state facts referenced by mustKeep.",
+      "excerpt": "(状态卡未更新)"
+    },
+    {
+      "source": "story/story_bible.md",
+      "reason": "Preserve canon constraints referenced by mustKeep.",
+      "excerpt": "界门为双向通道，但能量守恒定律在两界存在差异：地球侧物质穿越会衰减37%，异界侧魔法穿越会固化92%"
+    },
+    {
+      "source": "story/volume_outline.md",
+      "reason": "Anchor the default planning node for this chapter.",
+      "excerpt": "**第一卷：裂隙初开（章1-20）**"
+    },
+    {
+      "source": "story/current_state.md#当前冲突",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前冲突 | 两界规则交互引发的能量异常 + 未知生物信号来源的追踪需求"
+    },
+    {
+      "source": "story/current_state.md#当前目标",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前目标 | 抵达观测站继续分析数据，验证\"魔法即规则具象化\"理论，追踪生物信号来源"
+    },
+    {
+      "source": "story/current_state.md#主角状态",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "主角状态 | 完成光谱解析实验，确认魔法本质为规则应用；发现神秘光球（92.7THz）悬浮在撤离路线上"
+    },
+    {
+      "source": "story/current_state.md#当前限制",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前限制 | 运输车队即将抵达（约10分钟后），需保持无线电静默；手掌光纹持续发热"
+    },
+    {
+      "source": "story/chapter_summaries.md#1",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "裂隙区的回声 | 完成首次频率匹配实验，激活跨界认知桥梁，紧急撤离启动 | 手掌光纹永久融合，确认临界值动态函数规律 | HOOK_005激活，92.3%信号强度升级"
+    },
+    {
+      "source": "story/chapter_summaries.md#2",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "光谱解析 | 完成光谱解析实验，确认魔法本质为规则应用；发现神秘光球悬浮在撤离路线上 | 验证\"魔法即规则具象化\"理论；手掌光纹持续发热 | HOOK_004证实主动机制存在；埋设新未知信号源伏笔"
+    }
+  ]
+}

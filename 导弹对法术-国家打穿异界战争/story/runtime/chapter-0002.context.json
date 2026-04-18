@@ -1,0 +1,70 @@
+{
+  "chapter": 2,
+  "selectedContext": [
+    {
+      "source": "story/current_focus.md",
+      "reason": "Current task focus for this chapter.",
+      "excerpt": "（描述接下来 1-3 章最需要优先推进的内容。）"
+    },
+    {
+      "source": "story/current_state.md",
+      "reason": "Preserve hard state facts referenced by mustKeep.",
+      "excerpt": "| 字段 | 值 |"
+    },
+    {
+      "source": "story/story_bible.md",
+      "reason": "Preserve canon constraints referenced by mustKeep.",
+      "excerpt": "界门为双向通道，但能量守恒定律在两界存在差异：地球侧物质穿越会衰减37%，异界侧魔法穿越会固化92%"
+    },
+    {
+      "source": "story/volume_outline.md",
+      "reason": "Anchor the default planning node for this chapter.",
+      "excerpt": "：用激光测距仪意外解析出元素法术的光谱特征（能力展示）"
+    },
+    {
+      "source": "story/current_state.md#当前冲突",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前冲突 | 两界规则深度交互引发的持续能量波动与未解析信息威胁"
+    },
+    {
+      "source": "story/current_state.md#当前目标",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前目标 | 安全抵达观测站3471，解析传输来的异界信息，确认界门完全关闭"
+    },
+    {
+      "source": "story/current_state.md#主角状态",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "主角状态 | 完成首次双界规则同步实验，手掌光纹已融入皮肤纹理，正在紧急撤离途中"
+    },
+    {
+      "source": "story/current_state.md#当前限制",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前限制 | 撤离程序进行中（剩余42分钟），界门能量残留需二次扫描验证"
+    },
+    {
+      "source": "story/chapter_summaries.md#1",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "裂隙区的回声 | 完成首次频率匹配实验，激活跨界认知桥梁，紧急撤离启动 | 手掌光纹永久融合，确认临界值动态函数规律 | HOOK_005激活，92.3%信号强度升级"
+    },
+    {
+      "source": "story/pending_hooks.md#HOOK_003",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "文明 | progressing | 102 | 异界文明的存在形式"
+    },
+    {
+      "source": "story/pending_hooks.md#HOOK_001",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "科技 | open | 38 | 规则公式的真正用途"
+    },
+    {
+      "source": "story/pending_hooks.md#HOOK_002",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "魔法 | open | 57 | 影行者真实身份与目的"
+    },
+    {
+      "source": "story/pending_hooks.md#HOOK_004",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "能量 | open | 89 | 能量衰减规律的关键变量"
+    }
+  ]
+}

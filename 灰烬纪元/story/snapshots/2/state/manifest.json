@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "language": "en",
+  "lastAppliedChapter": 123,
+  "projectionVersion": 1,
+  "migrationWarnings": [
+    "伏笔编号:startChapter normalized from \"内容描述\" to 0",
+    "伏笔编号:status normalized from \"关联事件\" to \"open\"",
+    "H-001:startChapter normalized from \"胸口暗红斑点\" to 0",
+    "H-001:status normalized from \"火焰觉醒事件\" to \"open\"",
+    "H-002:startChapter normalized from \"师傅的异常行为模式\" to 0",
+    "H-002:status normalized from \"破庙秘密揭示\" to \"open\"",
+    "H-003:startChapter normalized from \"灰雾密度与凝胶状屏障\" to 0",
+    "H-003:status normalized from \"灰雾侵蚀机制解析\" to \"open\"",
+    "H-001:lastAdvancedChapter normalized from \"灰商真实身份不明，兜帽下有特殊材质反光\" to 0",
+    "H-002:lastAdvancedChapter normalized from \"洞穴角落有半透明被困者，存在值波动微弱\" to 0",
+    "H-003:lastAdvancedChapter normalized from \"确认至少凝焰境以上修为，已接近洞穴\" to 0",
+    "H-004:lastAdvancedChapter normalized from \"防御系统可感知存在值波动\" to 0",
+    "H-005:lastAdvancedChapter normalized from \"地图唯一目的地，灰商的交易对象将到场\" to 0",
+    "H-002:lastAdvancedChapter normalized from \"拍卖场唯一竞价者，同为庇护所住民\" to 0",
+    "H-003:lastAdvancedChapter normalized from \"沈烬目标之一，尚未发现具体线索\" to 0",
+    "H-004:lastAdvancedChapter normalized from \"契约提及但未见实际运作\" to 0",
+    "H-005:lastAdvancedChapter normalized from \"已接近洞穴，数量不详\" to 0",
+    "H-005:lastAdvancedChapter normalized from \"已接近洞穴，数量不详；拍卖场对决即将开始\" to 0",
+    "-:startChapter normalized from \"-\" to 0",
+    "-:status normalized from \"-\" to \"open\"",
+    "-:lastAdvancedChapter normalized from \"-\" to 0"
+  ]
+}

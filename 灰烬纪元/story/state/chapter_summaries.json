@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "chapter": 1,
+      "title": "拍卖场",
+      "characters": "沈烬、灰商、中年男人",
+      "events": "完成庇护所交易，获得信息卡与契约书；拍卖会旁观",
+      "stateChanges": "获得庇护所使用权；存在值4500点",
+      "hookActivity": "H-001/H-002/H-003开启",
+      "mood": "紧张→计算→暂时放松",
+      "chapterType": "生存/交易"
+    },
+    {
+      "chapter": 2,
+      "title": "第一笔交易",
+      "characters": "沈烬、灰烬猎户会守卫",
+      "events": "逃至庇护所，身份验证通过；拍卖会危机解除",
+      "stateChanges": "获得庇护所使用权；位置转移至安全区",
+      "hookActivity": "H-005推进（追杀者逼近）",
+      "mood": "紧张→短暂放松→警惕",
+      "chapterType": "逃亡/生存"
+    }
+  ]
+}
